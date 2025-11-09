@@ -1,0 +1,24 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Nov 10, 2025, 12:03:34 AM
+    Author     : LEGION
+*/
+table {
+    width: 100%;
+    text-align: center;
+}
+
+th, td {
+    padding: 8px;
+}
+
+.leave {
+    background-color: #ff4d4d; /* đỏ */
+}
+
+.work {
+    background-color: #7bed9f; /* xanh */
+}

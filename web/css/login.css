@@ -1,0 +1,96 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Nov 4, 2025, 12:12:10 AM
+    Author     : LEGION
+*/
+
+/* Đặt font và nền */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #74ABE2, #5563DE);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Khung form đăng nhập */
+.login-container {
+    background-color: #ffffff;
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    width: 380px;
+    text-align: center;
+}
+
+/* Tiêu đề */
+h2 {
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* Nhãn và ô nhập liệu */
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #444;
+}
+
+select,
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* Hiệu ứng khi focus */
+select:focus,
+input:focus {
+    border-color: #5563DE;
+    outline: none;
+    box-shadow: 0 0 5px rgba(85, 99, 222, 0.4);
+}
+
+/* Nút đăng nhập */
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #5563DE;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #3e4ec9;
+}
+
+/* Hiển thị lỗi */
+.error {
+    color: red;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* Dòng ghi chú cuối */
+.footer-text {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #666;
+}
